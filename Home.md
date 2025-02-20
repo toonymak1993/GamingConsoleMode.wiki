@@ -155,6 +155,6 @@ Contributions are welcome! Here’s how you can help:
 
 ## **Contact**
 
-For support, contact us via Discord: `.kosnix`.
+For support, contact us via Discord: `.kosnix`or '.Toonymak'.
 
 GCM is constantly evolving. Try it out and let us know how we can improve your experience! 
